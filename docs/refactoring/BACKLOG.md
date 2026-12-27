@@ -2,10 +2,16 @@
 
 ## First measurements
 
-This is a seed backlog. Measure the complete inventory before ranking the entire repository.
-The sample was measured from the clean snapshot `8e408650537bda3a51a8099e422b080891dcee7b`
-on 2026-12-27 using CodeScene MCP 1.5.1. Local `cs version` reported 1.0.41. The CLI and MCP
-scores have yet to be calibrated against one another. Preserve the precise returned scores.
+The [complete baseline dashboard](BASELINE.md) records the first complete snapshot at
+`2395d6be9cf0532474f5f47133bede238306b7ee`. The [ranked queue](codehealth-queue.csv) includes
+every one of the 470 maintained and 155 upstream files with a numeric score below 10.0,
+ordered by severity band, subsequent change count, exact score and path. The
+[full inventory](codehealth-baseline.json) also accounts for unsupported and no-scorable-code
+paths, dependencies, generated outputs, and non-code data.
+
+The first four scores below were measured from the clean snapshot
+`8e408650537bda3a51a8099e422b080891dcee7b` on 2026-12-27 using CodeScene MCP 1.5.1. All
+four match the complete CLI 1.0.41 baseline exactly. Preserve the precise returned scores.
 
 | ID | Path | Score | Evidence and next action | Track / state |
 | --- | --- | ---: | --- | --- |
@@ -14,6 +20,9 @@ scores have yet to be calibrated against one another. Preserve the precise retur
 | CH-003 | [`gpu/shim/bbport_settings.h`](../../gpu/shim/bbport_settings.h) | 9.68 | Run detailed review, identify callers and check shared settings ABI and defaults. | B / needs review |
 | CH-004 | [`rt_bounce.cpp`](../../gpu/shadps4/video_core/renderer_vulkan/rt_bounce.cpp) | 1.001246083351542 | `RtBounce::Record` is a Brain Method with 97 bumps and nesting depth 9. `ApplyFog` has 19 bumps and depth 6. Catalogue responsibilities/command-flow invariants, establish GPU evidence, and start with bounded host-side logic and safe file splits. | C / needs task plan and evidence |
 | CH-005 | [`rt_bounce.comp`](../../gpu/shadps4/video_core/host_shaders/rt_bounce.comp) | Unsupported | CodeScene MCP explicitly reported `.comp` as an unsupported file type. Map shader stages, host interfaces and fixed-input or matched-frame tests before refactoring large shader routines. | C / unsupported-language track |
+| CH-006 | [`vk_rasterizer.cpp`](../../gpu/shadps4/video_core/renderer_vulkan/vk_rasterizer.cpp) | 1.000055005993485 | Top-ranked measured hotspot, with Brain Method, nesting and other complexity findings. Identify independent recording/geometry responsibilities and establish verification before splitting. | C / needs task plan and evidence |
+| CH-007 | [`bbport_launcher_win.py`](../../launcher/bbport_launcher_win.py) | 1.43 | Third-ranked measured hotspot, with module size, nesting, complexity and argument-count findings. Identify pure settings/layout/launch responsibilities and validate the existing launcher suite baseline. | A/B / needs task plan |
+| CH-008 | [`bbport_overlay.cpp`](../../gpu/shim/bbport_overlay.cpp) | 1.45 | Fourth-ranked measured hotspot. Identify settings-panel responsibilities with existing dev/public and shared graphics tests. | B/C / needs task plan |
 
 CH-001 baseline verification returned **5 tests passed** in `python3 -m unittest discover -s tests -p 'test_game_dir.py'`
 on macOS. No source refactors have been applied yet.
@@ -23,20 +32,22 @@ work, CH-002 is a candidate for the first severe-debt wave. CH-004 is central to
 and remains a high priority. Break it down into independently verifiable responsibility groups
 instead of treating its nearly four thousand-line `Record` method as a single rewrite.
 
-Other likely areas for the full sweep (unmeasured here) include the Windows launcher,
-`bbport_overlay.cpp`, `vk_rasterizer.cpp`, `rt_geometry_cache.cpp`, `rt_accel.cpp`,
-`vk_temporal_upscaler.cpp`, the shader recompiler, local runtime and networking adapters,
-translation and settings modules, and tests. Rank those areas from measured findings.
+40 maintained files are in the Red band, 262 in Yellow, 168 in Green, and 360 are optimal.
+Start preparing the red-band tasks after the small CH-001 pilot, prioritising the highest-risk
+renderer work alongside development of the GPU verification harness. Use the queue to select
+additional tasks and refresh the detailed review when beginning each one. The baseline also
+records 206 maintained files with an explicit null score and 75 unsupported code/build paths;
+review their maintainability dispositions as part of the whole-codebase campaign.
 
 ## Infrastructure backlog
 
 | ID | Deliverable | Exit evidence |
 | --- | --- | --- |
-| CH-I01 | Full scope inventory and sweep | Reproducible machine-readable baseline at a recorded commit, complete eligible/unsupported/upstream/generated/non-code classification, explicit errors and coverage report |
+| CH-I01 | Full scope inventory and sweep — done | [Baseline](codehealth-baseline.json) and [dashboard](BASELINE.md) record 2,333 tracked paths, all 1,502 eligible files analysed, zero unresolved results, and a complete ranked debt queue |
 | CH-I02 | Reference test and build matrix | Verified relevant test commands, baseline failures/skips, dev/public configurations and a Windows execution path |
 | CH-I03 | Mechanical refactoring guards | Tested constant/call/structural comparisons with combined checks for file moves and known limitations |
 | CH-I04 | Frame, command/resource and performance comparison | Matched reference/candidate runs, repeat variance, documented scenario corpus, captured artifacts and pass/fail criteria |
-| CH-I05 | Campaign reporting and safeguards | Current sweep refreshed per wave, full change-set review, per-file 10.0 progress, regression detection on normal changes |
+| CH-I05 | Campaign reporting and safeguards — in progress | Versioned CodeScene and CodeRabbit hooks merged; [current snapshot](codehealth-current.json) and ranked queue initialized. Continue refreshing the sweep and checking integrated wave changes. |
 
 ## Task lifecycle
 
@@ -73,3 +84,4 @@ this directory when their evidence or history outgrows the table.
 | Date | Task | Result |
 | --- | --- | --- |
 | 2026-12-27 | Campaign setup | Measured four scorable files, identified unsupported compute shader, verified game-directory test baseline; full inventory and first refactoring step pending. |
+| 2026-12-27 | CH-I01 | Complete baseline at `2395d6b`. 830 maintained files scored, mean 8.660, 360 optimal (43.4%), 40 red. 276 upstream files scored; 396 total explicit no-scorable-code results; zero analysis errors. All three sweep/report tools scored 10.0. CH-001 remains the first refactoring pilot. |

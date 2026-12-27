@@ -1,0 +1,626 @@
+rank,scope,band,score,changes_since_import,path,findings
+1,maintained,Red,1.000055005993485,3,gpu/shadps4/video_core/renderer_vulkan/vk_rasterizer.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+2,maintained,Red,1.001246083351542,3,gpu/shadps4/video_core/renderer_vulkan/rt_bounce.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+3,maintained,Red,1.43,2,launcher/bbport_launcher_win.py,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+4,maintained,Red,1.45,2,gpu/shim/bbport_overlay.cpp,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+5,maintained,Red,1.25,1,gpu/shadps4/video_core/renderer_vulkan/rt_accel.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+6,maintained,Red,2.13,1,launcher/bbport_setup.py,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+7,maintained,Red,2.62,1,gpu/shadps4/video_core/renderer_vulkan/vk_pipeline_cache.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+8,maintained,Red,3.04,1,gpu/shim/bbport_settings.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Primitive Obsession
+9,maintained,Red,3.61,1,gpu/shadps4/video_core/renderer_vulkan/rt_area_settings.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Primitive Obsession"
+10,maintained,Red,3.75,1,gpu/shadps4/video_core/renderer_vulkan/rt_mesh_marks_file.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+11,maintained,Red,1.11,0,gpu/shadps4/video_core/renderer_vulkan/rt_geometry_cache.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+12,maintained,Red,1.21,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr4_v07.c,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+13,maintained,Red,1.24,0,gpu/shadps4/video_core/renderer_vulkan/rt_map_files.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+14,maintained,Red,1.41,0,gpu/shadps4/video_core/renderer_vulkan/vk_temporal_upscaler.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+15,maintained,Red,1.42,0,gpu/bbnet/vendor/shadps4/core/libraries/network/http.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments; Primitive Obsession"
+16,maintained,Red,1.96,0,src/probe.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+17,maintained,Red,1.99,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/backends/vk/ffx_vk.cpp,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments"
+18,maintained,Red,2.08,0,gpu/shadps4/video_core/amdgpu/liverpool.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+19,maintained,Red,2.18,0,gpu/shadps4/shader_recompiler/ir/passes/rt_alpha_analysis_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+20,maintained,Red,2.33,0,gpu/bbnet/vendor/shadps4/core/libraries/np/signaling_handler.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+21,maintained,Red,2.58,0,scripts/cpu_compat.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+22,maintained,Red,2.66,0,src/runtime_memory.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+23,maintained,Red,2.71,0,gpu/shadps4/video_core/texture_cache/texture_cache.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication
+24,maintained,Red,2.81,0,src/runtime_pad.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+25,maintained,Red,2.86,0,gpu/shadps4/core/libraries/gnmdriver/gnmdriver.cpp,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments"
+26,maintained,Red,3.05,0,launcher/bbport_saves.py,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+27,maintained,Red,3.19,0,gpu/shadps4/video_core/amdgpu/tiling.cpp,Overall Code Complexity; Complex Method; Code Duplication
+28,maintained,Red,3.21,0,gpu/shadps4/video_core/renderer_vulkan/rt_cache_policy.h,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+29,maintained,Red,3.21,0,src/runtime_file.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+30,maintained,Red,3.4,0,gpu/shadps4/shader_recompiler/frontend/translate/vector_alu.cpp,Number of Functions in a Single Module; Complex Method; Code Duplication; Excess Number of Function Arguments
+31,maintained,Red,3.45,0,gpu/shadps4/video_core/renderer_vulkan/rt_sprite_lights.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+32,maintained,Red,3.49,0,gpu/shadps4/shader_recompiler/frontend/translate/translate.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+33,maintained,Red,3.52,0,run.py,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+34,maintained,Red,3.56,0,tools/build_cpu_compat.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+35,maintained,Red,3.61,0,src/runtime_input_config.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method"
+36,maintained,Red,3.66,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_manager.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+37,maintained,Red,3.84,0,launcher/bbport_help.py,"Low Cohesion; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+38,maintained,Red,3.87,0,gpu/shadps4/video_core/renderer_vulkan/liverpool_to_vk.cpp,Lines of Code in a Single File; Overall Code Complexity; Complex Method; Large Method
+39,maintained,Red,3.92,0,gpu/shadps4/shader_recompiler/backend/spirv/spirv_emit_context.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+40,maintained,Red,3.99,0,gpu/shadps4/shader_recompiler/frontend/decode.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication
+41,maintained,Yellow,8.43,2,tests/test_pt_quality.cpp,Complex Method; Excess Number of Function Arguments
+42,maintained,Yellow,4.81,1,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+43,maintained,Yellow,4.93,1,gpu/shadps4/video_core/renderer_vulkan/rt_mesh_marks.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+44,maintained,Yellow,5.06,1,gpu/shadps4/video_core/renderer_vulkan/rt_area_lights.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+45,maintained,Yellow,6.08,1,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_special.cpp,Lines of Code in a Single File; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments
+46,maintained,Yellow,7.55,1,tests/test_player_mistakes.py,Low Cohesion
+47,maintained,Yellow,7.7,1,packaging/windows/stage_release_notices.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+48,maintained,Yellow,8.32,1,packaging/windows/check_pt_package.py,Bumpy Road Ahead; Complex Method; Complex Conditional
+49,maintained,Yellow,8.54,1,packaging/windows/runtime_sources.py,Overall Code Complexity; Complex Method; Complex Conditional
+50,maintained,Yellow,8.69,1,tests/test_motion_shaders.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+51,maintained,Yellow,4.09,0,gpu/shim/bbport_prompt_icons.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+52,maintained,Yellow,4.24,0,tests/test_cpu_compat.py,"Low Cohesion; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments"
+53,maintained,Yellow,4.28,0,gpu/shadps4/shader_recompiler/ir/passes/resource_patching_pass.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+54,maintained,Yellow,4.33,0,gpu/shadps4/video_core/buffer_cache/buffer_cache.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+55,maintained,Yellow,4.37,0,src/local_chalice.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+56,maintained,Yellow,4.41,0,gpu/shadps4/video_core/renderer_vulkan/fsr411/fsr411.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+57,maintained,Yellow,4.52,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_3_1_5_bridge.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+58,maintained,Yellow,4.58,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr4_v07_provider.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+59,maintained,Yellow,4.58,0,scripts/patches.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+60,maintained,Yellow,4.64,0,gpu/shadps4/core/libraries/videoout/driver.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+61,maintained,Yellow,4.65,0,gpu/shadps4/video_core/renderer_vulkan/vk_frame_generation.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+62,maintained,Yellow,4.66,0,src/runtime_ajm.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+63,maintained,Yellow,4.67,0,gpu/third_party/fsr-vulkan/src/ffx_vk_portable.c,Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+64,maintained,Yellow,4.8,0,gpu/shadps4/video_core/renderer_vulkan/rt_sprite_marks.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+65,maintained,Yellow,4.85,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_3_1_5_reflection.c,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+66,maintained,Yellow,4.87,0,gpu/shadps4/shader_recompiler/ir/passes/flatten_extended_userdata_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication"
+67,maintained,Yellow,4.89,0,gpu/shim/window.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+68,maintained,Yellow,4.91,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_matching2/np_matching2_mm.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+69,maintained,Yellow,4.91,0,gpu/shadps4/video_core/renderer_vulkan/vk_pipeline_serialization.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments"
+70,maintained,Yellow,4.95,0,launcher/bbport_hardware.py,Low Cohesion; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+71,maintained,Yellow,4.99,0,gpu/shadps4/video_core/renderer_vulkan/vk_instance.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+72,maintained,Yellow,5.02,0,gpu/shadps4/shader_recompiler/frontend/translate/vector_memory.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Code Duplication; Excess Number of Function Arguments
+73,maintained,Yellow,5.05,0,gpu/shadps4/video_core/renderer_vulkan/rt_baked.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+74,maintained,Yellow,5.05,0,launcher/bbport_benchmark.py,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+75,maintained,Yellow,5.11,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/components/fsr3upscaler/ffx_fsr3upscaler.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method; Excess Number of Function Arguments
+76,maintained,Yellow,5.19,0,gpu/shadps4/video_core/renderer_vulkan/rt_mist_levels.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+77,maintained,Yellow,5.21,0,tests/test_fsr411_compare.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+78,maintained,Yellow,5.23,0,gpu/shadps4/video_core/renderer_vulkan/vk_presenter.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+79,maintained,Yellow,5.23,0,src/lc_desc.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+80,maintained,Yellow,5.4,0,launcher/bbport_update.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+81,maintained,Yellow,5.43,0,gpu/third_party/fsr-vulkan/src/ffx_vk_rayregeneration_contract.c,Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+82,maintained,Yellow,5.45,0,gpu/shadps4/video_core/renderer_vulkan/rt_foliage.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+83,maintained,Yellow,5.46,0,gpu/bbnet/vendor/shadps4/shadnet/client.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments; Primitive Obsession"
+84,maintained,Yellow,5.47,0,gpu/shadps4/shader_recompiler/ir/passes/phi_simplification_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+85,maintained,Yellow,5.53,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_fsr3upscaler.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method; Excess Number of Function Arguments
+86,maintained,Yellow,5.54,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/components/frameinterpolation/ffx_frameinterpolation.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Large Method
+87,maintained,Yellow,5.56,0,gpu/shadps4/shader_recompiler/ir/ir_emitter.cpp,Number of Functions in a Single Module; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+88,maintained,Yellow,5.56,0,gpu/shadps4/shader_recompiler/ir/passes/hull_shader_transform.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+89,maintained,Yellow,5.62,0,gpu/fg401_dx12/vk_fg401_native.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+90,maintained,Yellow,5.62,0,tools/fsr4cap/capture.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+91,maintained,Yellow,5.64,0,scripts/link_modules.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+92,maintained,Yellow,5.66,0,gpu/shadps4/core/libraries/avplayer/avplayer_source.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+93,maintained,Yellow,5.69,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/internal/ffx_frameinterpolation.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments
+94,maintained,Yellow,5.71,0,src/runtime_audio.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+95,maintained,Yellow,5.75,0,tools/local_chalice/short_desc.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+96,maintained,Yellow,5.76,0,gpu/shadps4/video_core/renderer_vulkan/vk_camera_motion.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+97,maintained,Yellow,5.8,0,gpu/shadps4/video_core/renderer_vulkan/vk_fsr411_native.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+98,maintained,Yellow,5.85,0,scripts/pc_menu.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+99,maintained,Yellow,5.9,0,gpu/shadps4/video_core/renderer_vulkan/rt_sprite_spots.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+100,maintained,Yellow,5.93,0,gpu/shadps4/shader_recompiler/ir/passes/constant_propagation_pass.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication
+101,maintained,Yellow,5.94,0,gpu/shadps4/shader_recompiler/ir/passes/resource_discover_pass.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication
+102,maintained,Yellow,5.94,0,launcher/bbport_input_config.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+103,maintained,Yellow,5.94,0,src/runtime_savedata.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+104,maintained,Yellow,5.99,0,gpu/shadps4/video_core/renderer_vulkan/vk_scene_resolution.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+105,maintained,Yellow,6.0,0,gpu/shim/bloodborne_cam.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+106,maintained,Yellow,6.02,0,scripts/quit_menu.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+107,maintained,Yellow,6.05,0,gpu/shadps4/common/memory_patcher.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; String Heavy Function Arguments"
+108,maintained,Yellow,6.07,0,gpu/shadps4/core/libraries/avplayer/avplayer_state.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+109,maintained,Yellow,6.07,0,scripts/prepare.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+110,maintained,Yellow,6.13,0,src/runtime_services.c,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+111,maintained,Yellow,6.19,0,gpu/shadps4/shader_recompiler/frontend/translate/data_share.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession
+112,maintained,Yellow,6.2,0,gpu/shadps4/video_core/renderer_vulkan/vk_object_motion.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+113,maintained,Yellow,6.21,0,tests/test_fg401_bridge.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+114,maintained,Yellow,6.22,0,gpu/shadps4/video_core/renderer_vulkan/vk_low_latency.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+115,maintained,Yellow,6.24,0,gpu/shadps4/video_core/renderer_vulkan/rt_game_lights.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+116,maintained,Yellow,6.25,0,launcher/bbport_search.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+117,maintained,Yellow,6.26,0,tests/test_object_motion_cache.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Large Method
+118,maintained,Yellow,6.31,0,gpu/shadps4/video_core/renderer_vulkan/vk_runtime.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+119,maintained,Yellow,6.33,0,launcher/bbport_report.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+120,maintained,Yellow,6.34,0,gpu/shadps4/video_core/renderer_vulkan/rt_sun_marks.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+121,maintained,Yellow,6.34,0,gpu/shadps4/video_core/renderer_vulkan/vk_draw_prep.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+122,maintained,Yellow,6.34,0,scripts/mods.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+123,maintained,Yellow,6.35,0,gpu/shim/bbport_pc_menu.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+124,maintained,Yellow,6.35,0,gpu/shim/bbport_prompts.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+125,maintained,Yellow,6.36,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_context_get_set.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+126,maintained,Yellow,6.39,0,gpu/shadps4/video_core/renderer_vulkan/vk_frame_capture.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+127,maintained,Yellow,6.39,0,gpu/shadps4/video_core/renderer_vulkan/vk_fsr4vk.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+128,maintained,Yellow,6.44,0,gpu/fg401_dx12/native_fg401.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+129,maintained,Yellow,6.44,0,tests/test_rt_exposure.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+130,maintained,Yellow,6.45,0,gpu/shadps4/video_core/renderer_vulkan/rt_sprite_bursts.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+131,maintained,Yellow,6.47,0,gpu/fsr411_dx12/native_fsr411.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+132,maintained,Yellow,6.48,0,gpu/shadps4/video_core/renderer_vulkan/rt_movable_objects.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+133,maintained,Yellow,6.51,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+134,maintained,Yellow,6.52,0,gpu/shadps4/video_core/renderer_vulkan/vk_fsr4.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+135,maintained,Yellow,6.56,0,gpu/shadps4/video_core/texture_cache/image.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Conditional; Excess Number of Function Arguments"
+136,maintained,Yellow,6.57,0,gpu/bbnet/vendor/shadps4/core/net/p2p_transport.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+137,maintained,Yellow,6.58,0,gpu/shadps4/shader_recompiler/frontend/translate/scalar_alu.cpp,Complex Method; Code Duplication
+138,maintained,Yellow,6.59,0,gpu/shadps4/shader_recompiler/frontend/control_flow_graph.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+139,maintained,Yellow,6.63,0,launcher/bbport_launcher.py,Lines of Code in a Single File; Bumpy Road Ahead; Complex Method; Complex Conditional; Large Method
+140,maintained,Yellow,6.64,0,src/runtime_kernel.c,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+141,maintained,Yellow,6.67,0,scripts/esd.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+142,maintained,Yellow,6.67,0,scripts/link_libc.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+143,maintained,Yellow,6.74,0,gpu/tools/fsr4_bench.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+144,maintained,Yellow,6.81,0,src/runtime_rebirth.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; String Heavy Function Arguments"
+145,maintained,Yellow,6.82,0,tests/test_taa_shader.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+146,maintained,Yellow,6.99,0,src/runtime_discord.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+147,maintained,Yellow,7.0,0,tools/redzone_sites.py,Bumpy Road Ahead; Complex Method; Complex Conditional
+148,maintained,Yellow,7.01,0,gpu/shadps4/video_core/renderer_vulkan/vk_graphics_pipeline.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+149,maintained,Yellow,7.06,0,gpu/shadps4/shader_recompiler/ir/passes/rt_lamp_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+150,maintained,Yellow,7.08,0,launcher/bbport_yharnam.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+151,maintained,Yellow,7.11,0,tests/test_fsr41_fused_output.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+152,maintained,Yellow,7.13,0,gpu/shadps4/video_core/renderer_vulkan/vk_scheduler.h,Bumpy Road Ahead; Complex Method; Complex Conditional; Primitive Obsession
+153,maintained,Yellow,7.15,0,gpu/shadps4/shader_recompiler/ir/microinstruction.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+154,maintained,Yellow,7.16,0,gpu/shadps4/shader_recompiler/ir/passes/shared_memory_to_storage_pass.cpp,Complex Method; Complex Conditional
+155,maintained,Yellow,7.18,0,gpu/dlss_bridge/bbport_dlss_bridge.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+156,maintained,Yellow,7.28,0,tests/test_pad.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+157,maintained,Yellow,7.3,0,tests/test_fg401_ui.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+158,maintained,Yellow,7.32,0,tests/test_launcher_completeness.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+159,maintained,Yellow,7.36,0,src/runtime_sema.c,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+160,maintained,Yellow,7.37,0,src/runtime_mutex.c,Complex Method; Complex Conditional
+161,maintained,Yellow,7.38,0,scripts/linux_start.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+162,maintained,Yellow,7.43,0,tests/test_launcher_search_questions.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+163,maintained,Yellow,7.43,0,tests/test_launcher_translations.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+164,maintained,Yellow,7.44,0,tests/test_shared_graphics_overlay.cpp,Bumpy Road Ahead; Complex Method
+165,maintained,Yellow,7.45,0,gpu/shadps4/shader_recompiler/frontend/structured_control_flow.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments"
+166,maintained,Yellow,7.45,0,scripts/rebirth.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Large Method"
+167,maintained,Yellow,7.48,0,scripts/hud_layout.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+168,maintained,Yellow,7.51,0,gpu/shadps4/shader_recompiler/ir/passes/resource_pass.h,Complex Method
+169,maintained,Yellow,7.51,0,tests/cpu_harness.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+170,maintained,Yellow,7.52,0,gpu/fg401_dx12/fg401_capabilities.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+171,maintained,Yellow,7.52,0,gpu/shadps4/shader_recompiler/ir/passes/rt_batch_placement_pass.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+172,maintained,Yellow,7.54,0,gpu/shadps4/video_core/renderer_vulkan/vk_scheduler.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+173,maintained,Yellow,7.55,0,tests/test_launcher_saves.py,Low Cohesion
+174,maintained,Yellow,7.56,0,gpu/fsr411_dx12/fsr411_support.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+175,maintained,Yellow,7.56,0,gpu/shadps4/video_core/renderer_vulkan/rt_rr_guides.cpp,Overall Code Complexity; Complex Method; Complex Conditional
+176,maintained,Yellow,7.59,0,tests/test_scaled_motion_debug.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+177,maintained,Yellow,7.65,0,gpu/shadps4/shader_recompiler/frontend/instruction.cpp,Complex Method; Complex Conditional
+178,maintained,Yellow,7.65,0,src/compat_win.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+179,maintained,Yellow,7.66,0,gpu/shadps4/shader_recompiler/ir/passes/readlane_elimination_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+180,maintained,Yellow,7.66,0,gpu/shadps4/video_core/renderer_vulkan/ui_composition.h,Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession
+181,maintained,Yellow,7.66,0,launcher/bbport_character.py,"Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+182,maintained,Yellow,7.67,0,gpu/shadps4/shader_recompiler/ir/basic_block.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+183,maintained,Yellow,7.69,0,gpu/shadps4/video_core/renderer_vulkan/vk_barrier_tracker.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+184,maintained,Yellow,7.69,0,tests/test_runtime.c,Overall Code Complexity; Complex Method
+185,maintained,Yellow,7.7,0,gpu/shadps4/shader_recompiler/ir/passes/inverse_ballot_elimination_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+186,maintained,Yellow,7.7,0,gpu/shadps4/shader_recompiler/ir/passes/ssa_rewrite_pass.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+187,maintained,Yellow,7.71,0,tests/test_rt_cache_policy.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+188,maintained,Yellow,7.73,0,gpu/shadps4/video_core/renderer_vulkan/rt_debug_view.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+189,maintained,Yellow,7.73,0,src/runtime_rwlock.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+190,maintained,Yellow,7.74,0,tests/test_fsr411_sharpen.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+191,maintained,Yellow,7.75,0,gpu/shadps4/shader_recompiler/frontend/translate/export.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+192,maintained,Yellow,7.76,0,gpu/shadps4/video_core/renderer_vulkan/vk_platform.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method
+193,maintained,Yellow,7.78,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_matching2/np_matching2_signaling.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+194,maintained,Yellow,7.78,0,gpu/shim/bbport_sampler.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+195,maintained,Yellow,7.83,0,launcher/bbport_fsr411.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+196,maintained,Yellow,7.84,0,src/runtime_content.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+197,maintained,Yellow,7.87,0,gpu/shadps4/shader_recompiler/ir/attribute.cpp,Complex Method
+198,maintained,Yellow,7.87,0,gpu/shadps4/video_core/texture_cache/blit_helper.cpp,Code Duplication; Large Method; Excess Number of Function Arguments
+199,maintained,Yellow,7.9,0,gpu/shadps4/common/aes.h,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession
+200,maintained,Yellow,7.9,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_image.cpp,Bumpy Road Ahead; Complex Method; Code Duplication; Excess Number of Function Arguments
+201,maintained,Yellow,7.9,0,gpu/shadps4/video_core/renderer_vulkan/rt_tree_overlap.h,Complex Method; Complex Conditional; Excess Number of Function Arguments
+202,maintained,Yellow,7.9,0,gpu/shadps4/video_core/texture_cache/image_info.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+203,maintained,Yellow,7.9,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr4_v07_schedule.c,Overall Code Complexity; Complex Method; Complex Conditional
+204,maintained,Yellow,7.9,0,scripts/clean_eboot.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+205,maintained,Yellow,7.93,0,gpu/shadps4/shader_recompiler/ir/passes/shader_info_collection_pass.cpp,Complex Method
+206,maintained,Yellow,7.96,0,gpu/shadps4/video_core/renderer_vulkan/vk_fsr412_driver.cpp,Overall Code Complexity; Complex Method
+207,maintained,Yellow,7.96,0,gpu/shadps4/video_core/renderer_vulkan/vk_staging_buffer_pool.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+208,maintained,Yellow,8.03,0,gpu/fg401_dx12/sdk24_fg.h,Overall Code Complexity; Complex Method; Complex Conditional
+209,maintained,Yellow,8.03,0,gpu/fsr411_dx12/sdk24_upscaling.h,Overall Code Complexity; Complex Method; Complex Conditional
+210,maintained,Yellow,8.03,0,gpu/third_party/fsr-vulkan/src/ffx_1_1_4_portability.hpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+211,maintained,Yellow,8.03,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_3_1_6_framegen.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+212,maintained,Yellow,8.06,0,gpu/shadps4/shader_recompiler/ir/passes/rt_skinning_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+213,maintained,Yellow,8.06,0,gpu/shadps4/video_core/amdgpu/pixel_format.h,Overall Code Complexity; Complex Method
+214,maintained,Yellow,8.06,0,gpu/shadps4/video_core/renderer_vulkan/rt_area_fog.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+215,maintained,Yellow,8.06,0,gpu/shadps4/video_core/renderer_vulkan/vk_checkpoints.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication
+216,maintained,Yellow,8.07,0,gpu/shadps4/common/bit_array.h,Bumpy Road Ahead; Complex Method; Code Duplication
+217,maintained,Yellow,8.07,0,gpu/shadps4/video_core/renderer_vulkan/host_passes/fsr_pass.cpp,Complex Method; Large Method; Excess Number of Function Arguments
+218,maintained,Yellow,8.07,0,src/runtime.c,Complex Method; Complex Conditional
+219,maintained,Yellow,8.13,0,launcher/bbport_theme.py,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+220,maintained,Yellow,8.15,0,gpu/shadps4/video_core/cache_storage.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+221,maintained,Yellow,8.15,0,src/offline_slot.cpp,Overall Code Complexity; Complex Method; Complex Conditional
+222,maintained,Yellow,8.17,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_portable.cpp,Overall Code Complexity; Complex Method
+223,maintained,Yellow,8.2,0,gpu/shim/bbport_hang_snapshot.h,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+224,maintained,Yellow,8.2,0,scripts/game_files.py,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+225,maintained,Yellow,8.22,0,tests/test_prompt_icons.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+226,maintained,Yellow,8.23,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/components/fsr3/ffx_fsr3.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+227,maintained,Yellow,8.24,0,scripts/fetch_fsr4vk.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+228,maintained,Yellow,8.25,0,tools/local_chalice/make_catalog_v4.py,"Bumpy Road Ahead; Deep, Nested Complexity; Global Conditionals; Complex Method"
+229,maintained,Yellow,8.28,0,launcher/bbport_trophies.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+230,maintained,Yellow,8.28,0,tools/hitch_report.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+231,maintained,Yellow,8.3,0,gpu/shadps4/video_core/renderer_vulkan/vk_recorder_trace.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+232,maintained,Yellow,8.31,0,gpu/shadps4/video_core/renderer_vulkan/rt_sky_marks.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+233,maintained,Yellow,8.33,0,gpu/fg401_dx12/fg401_support.cpp,Complex Method; Complex Conditional
+234,maintained,Yellow,8.33,0,gpu/shadps4/shader_recompiler/ir/passes/shared_memory_barrier_pass.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+235,maintained,Yellow,8.34,0,tests/test_fsr4vk.cpp,Bumpy Road Ahead; Complex Method
+236,maintained,Yellow,8.36,0,gpu/shadps4/common/io_file.cpp,Complex Method; Code Duplication
+237,maintained,Yellow,8.36,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_3_1_5_descriptor.c,Bumpy Road Ahead; Complex Method; Complex Conditional
+238,maintained,Yellow,8.37,0,gpu/shadps4/shader_recompiler/ir/passes/shared_memory_simplify_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+239,maintained,Yellow,8.39,0,gpu/shadps4/shader_recompiler/ir/passes/lower_wave64_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+240,maintained,Yellow,8.39,0,launcher/bbport_respec.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+241,maintained,Yellow,8.41,0,gpu/bbnet/bbnet_glue.cpp,Complex Conditional; Excess Number of Function Arguments
+242,maintained,Yellow,8.41,0,gpu/shadps4/video_core/buffer_cache/memory_tracker.h,Overall Code Complexity; Complex Method; Complex Conditional
+243,maintained,Yellow,8.41,0,gpu/shim/bbport_frame_rate.h,Complex Method; Complex Conditional
+244,maintained,Yellow,8.41,0,tests/test_rt_map_files.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Large Method"
+245,maintained,Yellow,8.45,0,gpu/shadps4/common/path_util.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+246,maintained,Yellow,8.46,0,gpu/shadps4/shader_recompiler/ir/passes/lower_buffer_format_to_raw.cpp,Complex Method; Excess Number of Function Arguments
+247,maintained,Yellow,8.46,0,launcher/bbport_pad.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+248,maintained,Yellow,8.47,0,gpu/shadps4/core/libraries/kernel/equeue.cpp,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+249,maintained,Yellow,8.47,0,gpu/shadps4/video_core/renderer_vulkan/vk_shader_hle.cpp,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+250,maintained,Yellow,8.48,0,launcher/bbport_fsr41_ui.py,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+251,maintained,Yellow,8.5,0,launcher/bbport_vulkan.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+252,maintained,Yellow,8.52,0,scripts/vulkan_check.py,Overall Code Complexity; Complex Method; Complex Conditional
+253,maintained,Yellow,8.52,0,src/runtime_thread.c,Complex Method; Complex Conditional; Excess Number of Function Arguments
+254,maintained,Yellow,8.53,0,gpu/shadps4/shader_recompiler/ir/value.cpp,Complex Method
+255,maintained,Yellow,8.53,0,gpu/shadps4/video_core/renderer_vulkan/host_passes/pp_pass.cpp,Large Method; Excess Number of Function Arguments
+256,maintained,Yellow,8.54,0,gpu/shadps4/video_core/buffer_cache/range_set.h,Code Duplication
+257,maintained,Yellow,8.54,0,gpu/shadps4/video_core/page_manager.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+258,maintained,Yellow,8.54,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr4_v07_assets.c,Complex Method; Complex Conditional
+259,maintained,Yellow,8.54,0,launcher/bbport_trophy_icons.py,Bumpy Road Ahead; Complex Method; Complex Conditional
+260,maintained,Yellow,8.61,0,tests/test_fg401_stress.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+261,maintained,Yellow,8.66,0,gpu/shadps4/video_core/renderer_vulkan/rt_placed_lights.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+262,maintained,Yellow,8.66,0,tools/gpu_capabilities.c,Bumpy Road Ahead; Complex Method; Complex Conditional
+263,maintained,Yellow,8.67,0,gpu/shadps4/core/libraries/videoout/video_out.cpp,Bumpy Road Ahead; Complex Method; Code Duplication; Excess Number of Function Arguments
+264,maintained,Yellow,8.67,0,gpu/shadps4/video_core/renderer_vulkan/rt_lamp_marks.cpp,Complex Method; Excess Number of Function Arguments; Primitive Obsession
+265,maintained,Yellow,8.67,0,gpu/shadps4/video_core/renderer_vulkan/vk_dlss.cpp,Complex Method; Complex Conditional; Excess Number of Function Arguments
+266,maintained,Yellow,8.67,0,launcher/bbport_pad_art.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments"
+267,maintained,Yellow,8.67,0,scripts/fetch_yharnam.py,Overall Code Complexity; Complex Method; Complex Conditional
+268,maintained,Yellow,8.67,0,tests/test_launcher_background.py,Low Cohesion; Bumpy Road Ahead
+269,maintained,Yellow,8.67,0,tests/test_launcher_findable.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+270,maintained,Yellow,8.68,0,tools/fsr411_post_lds.py,Bumpy Road Ahead; Complex Method
+271,maintained,Yellow,8.7,0,gpu/shadps4/video_core/amdgpu/pixel_format.cpp,Complex Method
+272,maintained,Yellow,8.71,0,tests/test_pc_menu_upscaler.cpp,Bumpy Road Ahead; Complex Method
+273,maintained,Yellow,8.73,0,gpu/shadps4/shader_recompiler/frontend/copy_shader.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+274,maintained,Yellow,8.78,0,gpu/third_party/fsr-vulkan/src/ffx_vk_fsr3_3_1_5_pipeline.c,Bumpy Road Ahead; Complex Method; Complex Conditional
+275,maintained,Yellow,8.79,0,tests/test_file_positions.c,Overall Code Complexity; Complex Method
+276,maintained,Yellow,8.8,0,gpu/bbnet/include/windows_trust.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+277,maintained,Yellow,8.81,0,gpu/shadps4/core/libraries/avplayer/avplayer.cpp,Complex Conditional
+278,maintained,Yellow,8.81,0,gpu/shadps4/shader_recompiler/ir/dominance.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+279,maintained,Yellow,8.81,0,gpu/third_party/fsr-vulkan/src/ffx_vk_framegeneration_presenter.c,Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+280,maintained,Yellow,8.81,0,tests/test_patches.py,"Deep, Nested Complexity; Complex Method"
+281,maintained,Yellow,8.83,0,launcher/bbport_seamless.py,Bumpy Road Ahead; Complex Method; Complex Conditional
+282,maintained,Yellow,8.84,0,tests/test_rt_camera_light.cpp,Complex Method
+283,maintained,Yellow,8.85,0,gpu/shadps4/shader_recompiler/motion_storage.h,Complex Method
+284,maintained,Yellow,8.88,0,gpu/shadps4/video_core/renderer_vulkan/rt_game_wind.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+285,maintained,Yellow,8.89,0,gpu/shadps4/shader_recompiler/ir/reinterpret.h,Complex Method; Code Duplication
+286,maintained,Yellow,8.9,0,gpu/shadps4/video_core/renderer_vulkan/vk_draw_pipe.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+287,maintained,Yellow,8.9,0,launcher/bbport_driver_runtime.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+288,maintained,Yellow,8.92,0,launcher/bbport_signin.py,Complex Method; Complex Conditional; Excess Number of Function Arguments
+289,maintained,Yellow,8.94,0,tests/test_pc_menu_framegen.cpp,"Deep, Nested Complexity; Complex Method"
+290,maintained,Yellow,8.95,0,gpu/shadps4/shader_recompiler/ir/passes/ssa_repair_pass.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+291,maintained,Yellow,8.95,0,gpu/shadps4/video_core/renderer_vulkan/vk_gpu_profiler.cpp,Complex Method; Complex Conditional
+292,maintained,Yellow,8.95,0,gpu/shadps4/video_core/renderer_vulkan/vk_indirect_guard.cpp,Complex Method; Complex Conditional; Excess Number of Function Arguments
+293,maintained,Yellow,8.95,0,gpu/shadps4/video_core/renderer_vulkan/vk_swapchain.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method
+294,maintained,Yellow,8.95,0,gpu/shim/bbport_command_buffers.h,Bumpy Road Ahead; Complex Method; Complex Conditional
+295,maintained,Yellow,8.95,0,launcher/bbport_display.py,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+296,maintained,Yellow,8.95,0,tests/test_mods.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+297,maintained,Yellow,8.95,0,tests/test_ultrawide.py,"Bumpy Road Ahead; Deep, Nested Complexity; Excess Number of Function Arguments"
+298,maintained,Yellow,8.95,0,tools/fsr4cap/postpass_lds.py,Bumpy Road Ahead; Global Conditionals
+299,maintained,Yellow,8.95,0,tools/sample_report.py,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+300,maintained,Yellow,8.97,0,gpu/shadps4/shader_recompiler/ir/passes/lower_fp64_to_fp32.cpp,Complex Method
+301,maintained,Yellow,8.97,0,gpu/shadps4/shader_recompiler/ir/position.h,Complex Method; Excess Number of Function Arguments
+302,maintained,Yellow,8.98,0,tests/test_indirect_guard.cpp,Complex Method
+303,maintained,Green,9.66,3,gpu/shadps4/video_core/renderer_vulkan/rt_bounce.h,Complex Method
+304,maintained,Green,9.68,2,gpu/shim/bbport_settings.h,Primitive Obsession
+305,maintained,Green,9.36,1,tests/test_rt_mesh_marks.cpp,Complex Method
+306,maintained,Green,9.38,1,gpu/shadps4/video_core/renderer_vulkan/vk_rasterizer.h,"Deep, Nested Complexity"
+307,maintained,Green,9.38,1,launcher/bbport_linux_online.py,Complex Method; Excess Number of Function Arguments
+308,maintained,Green,9.63,1,gpu/shadps4/shader_recompiler/runtime_info.h,Complex Method
+309,maintained,Green,9.68,1,gpu/shadps4/video_core/renderer_vulkan/rt_circular_particles.h,Excess Number of Function Arguments
+310,maintained,Green,9.68,1,launcher/bbport_component_terms.py,Complex Method
+311,maintained,Green,9.0,0,tests/test_content.c,Complex Method
+312,maintained,Green,9.0,0,tests/test_gcn_float_rules.cpp,Complex Method; Excess Number of Function Arguments
+313,maintained,Green,9.01,0,gpu/shadps4/shader_recompiler/ir/passes/ring_access_elimination.cpp,Bumpy Road Ahead; Complex Method
+314,maintained,Green,9.01,0,gpu/shadps4/video_core/texture_cache/tile_manager.cpp,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+315,maintained,Green,9.01,0,gpu/shim/bbport_process_memory.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+316,maintained,Green,9.02,0,gpu/shadps4/video_core/amdgpu/pm4_cmds.h,Complex Method
+317,maintained,Green,9.02,0,launcher/bbport_fsr412.py,Complex Method; Excess Number of Function Arguments
+318,maintained,Green,9.02,0,tests/test_rt_sprite_lights.cpp,Complex Method; Excess Number of Function Arguments
+319,maintained,Green,9.03,0,tests/test_scene_resolution.cpp,Complex Method
+320,maintained,Green,9.04,0,launcher/bbport_tls.py,Complex Method; Complex Conditional
+321,maintained,Green,9.05,0,tools/fsr4cap/fsr4cap.c,Bumpy Road Ahead; Complex Method
+322,maintained,Green,9.07,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_p2p.cpp,Complex Method; Complex Conditional; Excess Number of Function Arguments
+323,maintained,Green,9.07,0,gpu/shim/bbport_hang.cpp,"Deep, Nested Complexity; Complex Method"
+324,maintained,Green,9.07,0,tools/bridge_helper/bridge_helper.c,Complex Method
+325,maintained,Green,9.08,0,tests/test_srt_walker.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+326,maintained,Green,9.09,0,gpu/shadps4/common/number_utils.cpp,Bumpy Road Ahead; Code Duplication
+327,maintained,Green,9.09,0,gpu/shadps4/core/libraries/avplayer/avplayer_common.cpp,Complex Method; Complex Conditional
+328,maintained,Green,9.09,0,gpu/shadps4/shader_recompiler/specialization.h,Bumpy Road Ahead; Complex Method
+329,maintained,Green,9.09,0,gpu/shadps4/video_core/renderer_vulkan/motion_history.h,Complex Conditional
+330,maintained,Green,9.09,0,gpu/shadps4/video_core/renderer_vulkan/rt_breadcrumbs.cpp,Bumpy Road Ahead; Complex Method
+331,maintained,Green,9.09,0,gpu/shadps4/video_core/texture_cache/texture_cache.h,Bumpy Road Ahead; Complex Method; Complex Conditional
+332,maintained,Green,9.09,0,gpu/shim/bbport_copy.cpp,Complex Conditional
+333,maintained,Green,9.09,0,gpu/shim/bbport_toggles.h,"Deep, Nested Complexity; Excess Number of Function Arguments"
+334,maintained,Green,9.09,0,launcher/bbport_fg401.py,Complex Method; Complex Conditional; Excess Number of Function Arguments
+335,maintained,Green,9.09,0,packaging/windows/check_launcher_runtime.py,Overall Code Complexity; Complex Method
+336,maintained,Green,9.09,0,src/vulkan_smoke.c,Complex Method; Complex Conditional
+337,maintained,Green,9.09,0,tests/test_launcher_tls.py,"Deep, Nested Complexity; Excess Number of Function Arguments"
+338,maintained,Green,9.09,0,tests/test_launcher_window.py,"Deep, Nested Complexity; Complex Method"
+339,maintained,Green,9.1,0,launcher/bbport_steam.py,Complex Method; Excess Number of Function Arguments
+340,maintained,Green,9.14,0,gpu/shadps4/shader_recompiler/recompiler.cpp,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+341,maintained,Green,9.15,0,tests/test_frame_rate.cpp,Complex Method
+342,maintained,Green,9.17,0,gpu/shadps4/shader_recompiler/frontend/format.cpp,Lines of Declarations in a Single File; Complex Method
+343,maintained,Green,9.18,0,tests/test_fsr24_api.cpp,Complex Method
+344,maintained,Green,9.24,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_kernel.cpp,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+345,maintained,Green,9.24,0,gpu/shadps4/common/range_lock.h,"Bumpy Road Ahead; Deep, Nested Complexity"
+346,maintained,Green,9.24,0,gpu/shadps4/shader_recompiler/ir/passes/lower_hardware_intrinsics.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional
+347,maintained,Green,9.24,0,gpu/shadps4/video_core/buffer_cache/region_manager.h,Bumpy Road Ahead; Complex Method; Complex Conditional
+348,maintained,Green,9.24,0,gpu/third_party/fsr-vulkan/src/ffx_vk_radiancecache_contract.c,Complex Method; Complex Conditional
+349,maintained,Green,9.24,0,tests/test_rebirth.py,"Bumpy Road Ahead; Deep, Nested Complexity"
+350,maintained,Green,9.24,0,tests/test_trophies.py,"Bumpy Road Ahead; Deep, Nested Complexity"
+351,maintained,Green,9.25,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/backends/shared/blob_accessors/ffx_frameinterpolation_shaderblobs.cpp,Complex Method; Primitive Obsession
+352,maintained,Green,9.26,0,tests/test_pad_triggers.c,Large Method; Excess Number of Function Arguments
+353,maintained,Green,9.29,0,scripts/cloth.py,Large Method
+354,maintained,Green,9.3,0,gpu/shadps4/video_core/renderer_vulkan/rt_albedo_textures.cpp,Complex Method; Large Method
+355,maintained,Green,9.31,0,tests/test_fsr24_vulkan_features.cpp,Complex Method
+356,maintained,Green,9.32,0,launcher/bbport_fsr41_details.py,Bumpy Road Ahead; Complex Method
+357,maintained,Green,9.32,0,tests/test_camera_motion.cpp,Complex Method
+358,maintained,Green,9.34,0,tests/test_fg402_sdk24_api.cpp,Complex Method
+359,maintained,Green,9.35,0,gpu/shim/bbport_fsr4vk_package.h,Bumpy Road Ahead; Complex Method
+360,maintained,Green,9.37,0,gpu/shadps4/shader_recompiler/ir/passes/lower_user_clip_planes.cpp,Bumpy Road Ahead; Complex Method
+361,maintained,Green,9.38,0,gpu/shadps4/common/io_file.h,Code Duplication
+362,maintained,Green,9.38,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_atomic.cpp,Excess Number of Function Arguments
+363,maintained,Green,9.38,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_composite.cpp,Excess Number of Function Arguments
+364,maintained,Green,9.38,0,gpu/shadps4/video_core/amdgpu/resource.h,Complex Method; Complex Conditional
+365,maintained,Green,9.38,0,gpu/shadps4/video_core/renderer_vulkan/rt_scene_image.cpp,Complex Method; Excess Number of Function Arguments
+366,maintained,Green,9.38,0,gpu/shim/bbport_flip_tail.h,Complex Conditional
+367,maintained,Green,9.38,0,gpu/shim/bbport_indirect_guard.h,Complex Conditional
+368,maintained,Green,9.38,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/backends/shared/blob_accessors/ffx_opticalflow_shaderblobs.cpp,Complex Method; Primitive Obsession
+369,maintained,Green,9.38,0,launcher/bbport_assets.py,Complex Method; Complex Conditional
+370,maintained,Green,9.38,0,launcher/bbport_frame.py,Complex Method; Complex Conditional
+371,maintained,Green,9.38,0,launcher/bbport_tray.py,Complex Conditional; Excess Number of Function Arguments
+372,maintained,Green,9.38,0,tests/test_launcher_character.py,Complex Method; Excess Number of Function Arguments
+373,maintained,Green,9.38,0,tests/test_rt_guard.cpp,Complex Method; Complex Conditional
+374,maintained,Green,9.38,0,tests/test_sema.c,Overall Code Complexity
+375,maintained,Green,9.38,0,tools/local_chalice/fmg_lookup.py,"Deep, Nested Complexity"
+376,maintained,Green,9.4,0,gpu/shadps4/shader_recompiler/frontend/fetch_shader.cpp,Bumpy Road Ahead; Complex Method
+377,maintained,Green,9.45,0,gpu/shadps4/shader_recompiler/ir/passes/dead_code_elimination_pass.cpp,Bumpy Road Ahead; Complex Method
+378,maintained,Green,9.47,0,gpu/shadps4/shader_recompiler/frontend/translate/scalar_flow.cpp,Complex Method
+379,maintained,Green,9.47,0,gpu/shadps4/shader_recompiler/ir/passes/lower_phis_to_regs_pass.cpp,Complex Method
+380,maintained,Green,9.47,0,tests/test_motion_history.cpp,Complex Method
+381,maintained,Green,9.47,0,tests/test_upscaler_support.cpp,Complex Method
+382,maintained,Green,9.49,0,gpu/shadps4/video_core/buffer_cache/fault_manager.cpp,Large Method
+383,maintained,Green,9.5,0,gpu/shadps4/shader_recompiler/ir/srt_gvn_table.h,Complex Method
+384,maintained,Green,9.51,0,gpu/shadps4/video_core/renderer_vulkan/vk_pipeline_common.cpp,Bumpy Road Ahead; Complex Method
+385,maintained,Green,9.52,0,tests/test_rt_lamp_marks.cpp,Complex Method
+386,maintained,Green,9.53,0,gpu/shadps4/common/logging/log.cpp,Bumpy Road Ahead; Complex Method
+387,maintained,Green,9.53,0,gpu/shadps4/core/libraries/avplayer/avplayer_impl.cpp,Complex Conditional
+388,maintained,Green,9.53,0,gpu/shadps4/shader_recompiler/ir/breadth_first_search.h,Bumpy Road Ahead; Complex Method
+389,maintained,Green,9.53,0,gpu/shadps4/shader_recompiler/motion_varyings.h,Bumpy Road Ahead; Complex Method
+390,maintained,Green,9.53,0,gpu/shadps4/video_core/renderdoc.cpp,Bumpy Road Ahead; Complex Method
+391,maintained,Green,9.53,0,gpu/shadps4/video_core/renderer_vulkan/rt_pose_overlap.h,Complex Conditional
+392,maintained,Green,9.53,0,gpu/shadps4/video_core/renderer_vulkan/scene_resolution.h,Complex Conditional
+393,maintained,Green,9.53,0,gpu/shim/bbport_fsr41_ui.h,Complex Conditional
+394,maintained,Green,9.53,0,gpu/shim/bbport_motion_ui.h,Complex Conditional
+395,maintained,Green,9.53,0,gpu/shim/bbport_pc_fsr.h,Complex Conditional
+396,maintained,Green,9.53,0,gpu/shim/core/emulator_settings.h,Complex Conditional
+397,maintained,Green,9.53,0,scripts/game_dir.py,Bumpy Road Ahead; Complex Method
+398,maintained,Green,9.53,0,tools/local_chalice/make_catalog.py,Bumpy Road Ahead; Global Conditionals
+399,maintained,Green,9.55,0,tests/test_copy_shader.cpp,Large Method
+400,maintained,Green,9.58,0,gpu/shim/bbport_frame_rate.cpp,Complex Method
+401,maintained,Green,9.58,0,tests/test_launcher_pt_settings.py,Large Method
+402,maintained,Green,9.58,0,tests/test_shared_graphics.cpp,Complex Method
+403,maintained,Green,9.6,0,gpu/shadps4/common/polyfill_thread.h,Large Method
+404,maintained,Green,9.6,0,tests/test_fg401_preferences.cpp,Complex Method
+405,maintained,Green,9.6,0,tests/test_file_mods.c,Complex Method
+406,maintained,Green,9.63,0,gpu/fsr411_dx12/fsr411_support.h,Complex Method
+407,maintained,Green,9.63,0,gpu/shadps4/shader_recompiler/frontend/translate/scalar_memory.cpp,Complex Method
+408,maintained,Green,9.63,0,gpu/third_party/fsr-vulkan/tools/capability_probe.c,Complex Method
+409,maintained,Green,9.63,0,packaging/windows/stage_pt_notices.py,Complex Method
+410,maintained,Green,9.63,0,tests/test_windows_trust.cpp,Complex Method
+411,maintained,Green,9.66,0,gpu/shadps4/common/key_manager.cpp,Complex Method
+412,maintained,Green,9.66,0,tests/test_fsr4_preferences.cpp,Complex Method
+413,maintained,Green,9.66,0,tools/fsr4cap/rootsig.c,Complex Method
+414,maintained,Green,9.68,0,gpu/fg401_dx12/fg401_support.h,Complex Method
+415,maintained,Green,9.68,0,gpu/fsr411_dx12/sdk24_vulkan_features.h,Excess Number of Function Arguments
+416,maintained,Green,9.68,0,gpu/shadps4/common/interval_set.h,Complex Conditional
+417,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_floating_point.cpp,Excess Number of Function Arguments
+418,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/backend/spirv/emit_spirv_integer.cpp,Excess Number of Function Arguments
+419,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/frontend/instruction.h,Complex Method
+420,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/frontend/translate/vector_interpolation.cpp,Complex Method
+421,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/ir/abstract_syntax_list.cpp,Complex Method
+422,maintained,Green,9.68,0,gpu/shadps4/shader_recompiler/ir/condition.h,Complex Method
+423,maintained,Green,9.68,0,gpu/shadps4/video_core/renderer_vulkan/fsr4vk_post.cpp,Excess Number of Function Arguments
+424,maintained,Green,9.68,0,gpu/shadps4/video_core/renderer_vulkan/fsr_support_cache.h,Complex Conditional
+425,maintained,Green,9.68,0,gpu/shadps4/video_core/renderer_vulkan/rt_buffer.cpp,Complex Conditional
+426,maintained,Green,9.68,0,gpu/shadps4/video_core/renderer_vulkan/vk_indirect_guard.h,Excess Number of Function Arguments
+427,maintained,Green,9.68,0,gpu/shadps4/video_core/texture_cache/image_view.cpp,Complex Method
+428,maintained,Green,9.68,0,gpu/shadps4/video_core/texture_cache/sampler.cpp,Excess Number of Function Arguments
+429,maintained,Green,9.68,0,gpu/shadps4/video_core/texture_cache/tile.h,Excess Number of Function Arguments
+430,maintained,Green,9.68,0,gpu/shim/common/logging/log.cpp,Excess Number of Function Arguments
+431,maintained,Green,9.68,0,gpu/shim/core/libraries/kernel/threads.h,Complex Method
+432,maintained,Green,9.68,0,gpu/shim/fsr411_vulkan_support.h,Complex Method
+433,maintained,Green,9.68,0,launcher/bbport_exit_backup.py,Excess Number of Function Arguments
+434,maintained,Green,9.68,0,launcher/bbport_fsr41.py,Excess Number of Function Arguments
+435,maintained,Green,9.68,0,packaging/windows/fsr_sdk_files.py,Complex Method
+436,maintained,Green,9.68,0,scripts/discord_names.py,Complex Method
+437,maintained,Green,9.68,0,scripts/effect_time.py,Complex Method
+438,maintained,Green,9.68,0,scripts/fov.py,Complex Conditional
+439,maintained,Green,9.68,0,scripts/package_files.py,Complex Conditional
+440,maintained,Green,9.68,0,src/runtime_rtc.c,Complex Method
+441,maintained,Green,9.68,0,tests/test_cpu_detection.py,Excess Number of Function Arguments
+442,maintained,Green,9.68,0,tests/test_fsr41_readiness.py,Complex Method
+443,maintained,Green,9.68,0,tests/test_fsr4vk_post.cpp,Complex Conditional
+444,maintained,Green,9.68,0,tests/test_hang_snapshot.cpp,Complex Method
+445,maintained,Green,9.68,0,tests/test_language_files.c,String Heavy Function Arguments
+446,maintained,Green,9.68,0,tests/test_launcher_borderless.py,Excess Number of Function Arguments
+447,maintained,Green,9.68,0,tests/test_launcher_report.py,Excess Number of Function Arguments
+448,maintained,Green,9.68,0,tests/test_launcher_search_live.py,Complex Method
+449,maintained,Green,9.68,0,tests/test_launcher_signin.py,Complex Method
+450,maintained,Green,9.68,0,tests/test_launcher_tests.py,Excess Number of Function Arguments
+451,maintained,Green,9.68,0,tests/test_launcher_update.py,Complex Conditional
+452,maintained,Green,9.68,0,tests/test_probe.py,Excess Number of Function Arguments
+453,maintained,Green,9.68,0,tests/test_rebirth_undo.c,Complex Method
+454,maintained,Green,9.68,0,tests/test_run_settings.py,Excess Number of Function Arguments
+455,maintained,Green,9.68,0,tests/test_ui_composition.cpp,Complex Method
+456,maintained,Green,9.68,0,tests/test_vulkan_check.py,Excess Number of Function Arguments
+457,maintained,Green,9.68,0,tools/alpha_trace.py,Complex Method
+458,maintained,Green,9.68,0,tools/check_launcher.py,Complex Method
+459,maintained,Green,9.68,0,tools/fsr4cap/extract.py,Excess Number of Function Arguments
+460,maintained,Green,9.84,0,gpu/shadps4/common/lru_cache.h,Bumpy Road Ahead
+461,maintained,Green,9.84,0,gpu/shadps4/common/sha1.h,Bumpy Road Ahead
+462,maintained,Green,9.84,0,gpu/shadps4/common/thread.cpp,Bumpy Road Ahead
+463,maintained,Green,9.84,0,gpu/shadps4/core/libraries/videodec/video_utils.cpp,Bumpy Road Ahead
+464,maintained,Green,9.84,0,gpu/shadps4/shader_recompiler/ir/passes/interpolated_integer_pass.cpp,Bumpy Road Ahead
+465,maintained,Green,9.84,0,gpu/shadps4/video_core/renderer_vulkan/vk_resource_pool.cpp,Bumpy Road Ahead
+466,maintained,Green,9.84,0,gpu/shim/bbport_mouse.cpp,Bumpy Road Ahead
+467,maintained,Green,9.84,0,gpu/shim/bbport_pad_use.h,Bumpy Road Ahead
+468,maintained,Green,9.84,0,launcher/bbport_gamepad.py,Bumpy Road Ahead
+469,maintained,Green,9.84,0,tests/allocator_fixture.py,Bumpy Road Ahead
+470,maintained,Green,9.84,0,tests/test_code_caves.py,Bumpy Road Ahead
+471,upstream,Red,1.0001348916687003,0,gpu/third_party/imgui/imgui.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments; Primitive Obsession"
+472,upstream,Red,1.0011210119531448,0,gpu/third_party/imgui/imgui_widgets.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+473,upstream,Red,1.0157772569346877,0,gpu/third_party/httplib/httplib.h,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Lines of Declarations in a Single File; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+474,upstream,Red,1.061313260125693,0,gpu/third_party/miniz/miniz_zip.c,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments"
+475,upstream,Red,1.12,0,gpu/third_party/imgui/imstb_truetype.h,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+476,upstream,Red,1.2,0,gpu/third_party/imgui/imgui_draw.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments; Primitive Obsession"
+477,upstream,Red,1.2,0,gpu/third_party/imgui/imgui_tables.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments; Primitive Obsession"
+478,upstream,Red,1.32,0,gpu/third_party/xbyak/xbyak/xbyak.h,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+479,upstream,Red,1.49,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_tus/np_tus.cpp,Number of Functions in a Single Module; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+480,upstream,Red,1.81,0,gpu/third_party/sirit/externals/SPIRV-Headers/tools/buildHeaders/jsoncpp/dist/jsoncpp.cpp,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments; Primitive Obsession"
+481,upstream,Red,1.91,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/backend/dx12/ffx_dx12.cpp,"Lines of Code in a Single File; Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments"
+482,upstream,Red,2.02,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net.cpp,Number of Functions in a Single Module; Bumpy Road Ahead; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments
+483,upstream,Red,2.05,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api/np_web_api_internal.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments"
+484,upstream,Red,2.15,0,gpu/third_party/xbyak/xbyak/xbyak_util.h,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+485,upstream,Red,2.35,0,gpu/third_party/miniz/miniz_tdef.c,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+486,upstream,Red,2.77,0,gpu/third_party/sirit/externals/SPIRV-Headers/include/spirv/unified1/spirv.h,Lines of Code in a Single File; Overall Code Complexity; Lines of Declarations in a Single File; Complex Method
+487,upstream,Red,3.15,0,gpu/bbnet/vendor/shadps4/core/net/guest_net.cpp,"Number of Functions in a Single Module; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+488,upstream,Red,3.17,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_matching2/np_matching2_internal.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Code Duplication; Excess Number of Function Arguments"
+489,upstream,Red,3.27,0,gpu/third_party/sirit/externals/SPIRV-Headers/include/spirv/unified1/spirv.hpp,Number of Functions in a Single Module; Overall Code Complexity; Lines of Declarations in a Single File; Complex Method
+490,upstream,Red,3.91,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_score/np_score.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+491,upstream,Red,3.91,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_trophy.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Large Method; Excess Number of Function Arguments"
+492,upstream,Yellow,4.04,0,gpu/bbnet/vendor/shadps4/core/net/p2p_tcp.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+493,upstream,Yellow,4.35,0,gpu/third_party/sirit/externals/SPIRV-Headers/tools/buildHeaders/jsonToSpirv.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method; Primitive Obsession; String Heavy Function Arguments
+494,upstream,Yellow,4.41,0,gpu/third_party/imgui/imstb_textedit.h,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments; Primitive Obsession"
+495,upstream,Yellow,4.7,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_score.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Overall Code Complexity; Complex Method; Code Duplication; Large Method; Excess Number of Function Arguments; Overall Function Size
+496,upstream,Yellow,4.76,0,gpu/third_party/miniz/miniz_tinfl.c,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Conditional; Excess Number of Function Arguments"
+497,upstream,Yellow,4.8,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_tus.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+498,upstream,Yellow,4.93,0,gpu/third_party/xbyak/xbyak/xbyak_mnemonic.h,Number of Functions in a Single Module; Complex Conditional; Excess Number of Function Arguments
+499,upstream,Yellow,5.1,0,gpu/third_party/imgui/backends/imgui_impl_vulkan.cpp,"Lines of Code in a Single File; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Large Method; Excess Number of Function Arguments"
+500,upstream,Yellow,5.33,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api/np_web_api.cpp,Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+501,upstream,Yellow,5.49,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_matching2/np_matching2.cpp,Lines of Code in a Single File; Bumpy Road Ahead; Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+502,upstream,Yellow,5.51,0,gpu/third_party/half/test/src/test11.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Code Duplication"
+503,upstream,Yellow,5.6,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_auth.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+504,upstream,Yellow,5.7,0,gpu/third_party/half/include/half.hpp,Number of Functions in a Single Module; Bumpy Road Ahead; Complex Method; Complex Conditional; Large Method
+505,upstream,Yellow,5.71,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api2/np_web_api2_internal.cpp,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Code Duplication; Excess Number of Function Arguments"
+506,upstream,Yellow,5.73,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/internal/ffx_provider_fsr3framegeneration.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+507,upstream,Yellow,5.81,0,gpu/bbnet/vendor/shadps4/core/net/host_net.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments"
+508,upstream,Yellow,5.82,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/api/internal/ffx_provider.h,"Brain Method; Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+509,upstream,Yellow,5.92,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_signaling/np_signaling.cpp,Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+510,upstream,Yellow,6.08,0,gpu/third_party/miniz/miniz.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+511,upstream,Yellow,6.38,0,gpu/third_party/imgui/imstb_rectpack.h,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession"
+512,upstream,Yellow,6.46,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_fsr2.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method; Excess Number of Function Arguments
+513,upstream,Yellow,6.51,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api2/np_web_api2.cpp,Complex Method; Complex Conditional; Code Duplication; Large Method; Excess Number of Function Arguments
+514,upstream,Yellow,6.52,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_utility/np_utility.cpp,Complex Method; Complex Conditional; Large Method; Excess Number of Function Arguments
+515,upstream,Yellow,6.76,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr1/ffx_fsr1.h,Code Duplication; Large Method; Excess Number of Function Arguments
+516,upstream,Yellow,6.77,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/fsr1/ffx_fsr1.h,Code Duplication; Large Method; Excess Number of Function Arguments
+517,upstream,Yellow,6.9,0,gpu/shadps4/video_core/host_shaders/fsr/ffx_fsr1.h,Code Duplication; Large Method; Excess Number of Function Arguments
+518,upstream,Yellow,6.93,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/internal/ffx_opticalflow.cpp,Bumpy Road Ahead; Complex Method; Large Method; Excess Number of Function Arguments
+519,upstream,Yellow,7.03,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_signaling/np_signaling_state.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+520,upstream,Yellow,7.06,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_util.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method"
+521,upstream,Yellow,7.1,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_fsr2_shaderblobs.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Code Duplication; Primitive Obsession
+522,upstream,Yellow,7.18,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/components/opticalflow/ffx_opticalflow.cpp,Bumpy Road Ahead; Complex Method; Large Method; Excess Number of Function Arguments
+523,upstream,Yellow,7.19,0,gpu/bbnet/vendor/shadps4/core/libraries/np/trophy_ui.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional"
+524,upstream,Yellow,7.2,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_common.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments"
+525,upstream,Yellow,7.27,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_commerce/np_commerce_ui.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Overall Code Complexity; Complex Method; Complex Conditional; Code Duplication"
+526,upstream,Yellow,7.32,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_log.cpp,Overall Code Complexity; Complex Method; Complex Conditional
+527,upstream,Yellow,7.47,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/backends/shared/blob_accessors/ffx_fsr3upscaler_shaderblobs.cpp,Bumpy Road Ahead; Complex Method; Code Duplication; Primitive Obsession
+528,upstream,Yellow,7.47,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_fsr3upscaler_shaderblobs.cpp,Bumpy Road Ahead; Complex Method; Code Duplication; Primitive Obsession
+529,upstream,Yellow,7.51,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_translate.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Excess Number of Function Arguments; Primitive Obsession
+530,upstream,Yellow,7.52,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/api/internal/ffx_query_fallback.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+531,upstream,Yellow,7.55,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/spd/ffx_spd.h,Code Duplication; Excess Number of Function Arguments
+532,upstream,Yellow,7.55,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/spd/ffx_spd.h,Code Duplication; Excess Number of Function Arguments
+533,upstream,Yellow,7.55,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/spd/ffx_spd.h,Code Duplication; Excess Number of Function Arguments
+534,upstream,Yellow,7.56,0,gpu/third_party/wepoll/wepoll.c,Lines of Code in a Single File; Bumpy Road Ahead; Complex Method; Complex Conditional
+535,upstream,Yellow,7.65,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/backends/shared/ffx_shader_blobs.cpp,Complex Method; Excess Number of Function Arguments
+536,upstream,Yellow,7.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/internal/ffx_frameinterpolation_shaderblobs.cpp,Complex Method; Code Duplication; Primitive Obsession
+537,upstream,Yellow,7.69,0,gpu/fsr24/sdk/api/include/vk/ffx_api_vk.h,Overall Code Complexity; Complex Method; Code Duplication
+538,upstream,Yellow,7.71,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_resolver.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional; Excess Number of Function Arguments
+539,upstream,Yellow,7.82,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/fsr3upscaler/ffx_fsr3upscaler_upsample.h,Bumpy Road Ahead; Complex Method; Code Duplication; Excess Number of Function Arguments
+540,upstream,Yellow,7.82,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr3upscaler/ffx_fsr3upscaler_upsample.h,Bumpy Road Ahead; Complex Method; Code Duplication; Excess Number of Function Arguments
+541,upstream,Yellow,7.98,0,gpu/third_party/magic_enum/include/magic_enum/magic_enum.hpp,Bumpy Road Ahead; Complex Method; Code Duplication
+542,upstream,Yellow,8.05,0,gpu/bbnet/vendor/shadps4/core/libraries/network/ssl.cpp,Number of Functions in a Single Module; Large Method
+543,upstream,Yellow,8.13,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api2/np_web_api2_context.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional; Code Duplication; Excess Number of Function Arguments
+544,upstream,Yellow,8.16,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_provider_fsr3upscale.cpp,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Large Method
+545,upstream,Yellow,8.21,0,gpu/fsr24/sdk/api/include/dx12/ffx_api_dx12.h,Bumpy Road Ahead; Complex Method
+546,upstream,Yellow,8.21,0,gpu/fsr411_dx12/sdk/api/include/dx12/ffx_api_dx12.h,Bumpy Road Ahead; Complex Method
+547,upstream,Yellow,8.21,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/api/include/dx12/ffx_api_dx12.h,Bumpy Road Ahead; Complex Method
+548,upstream,Yellow,8.34,0,third_party/LibAtrac9/C/src/unpack.c,Bumpy Road Ahead; Overall Code Complexity; Complex Method; Complex Conditional
+549,upstream,Yellow,8.4,0,gpu/third_party/magic_enum/include/magic_enum/magic_enum_containers.hpp,Bumpy Road Ahead; Complex Method
+550,upstream,Yellow,8.54,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/api/internal/ffx_api.cpp,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Complex Conditional"
+551,upstream,Yellow,8.54,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/internal/ffx_opticalflow_shaderblobs.cpp,Complex Method; Code Duplication
+552,upstream,Yellow,8.6,0,third_party/LibAtrac9/C/src/band_extension.c,Overall Code Complexity; Complex Method; Excess Number of Function Arguments
+553,upstream,Yellow,8.61,0,gpu/bbnet/vendor/shadps4/core/net/p2p_codec.cpp,Bumpy Road Ahead; Complex Method; Complex Conditional; Excess Number of Function Arguments
+554,upstream,Yellow,8.67,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/fsr3upscaler/ffx_fsr3upscaler_prepare_reactivity.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments"
+555,upstream,Yellow,8.67,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr3upscaler/ffx_fsr3upscaler_prepare_reactivity.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method; Excess Number of Function Arguments"
+556,upstream,Yellow,8.67,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/internal/ffx_provider_fsr2.cpp,Overall Code Complexity; Complex Method
+557,upstream,Yellow,8.73,0,gpu/bbnet/vendor/shadps4/core/libraries/network/netctl.cpp,Complex Method; Large Method
+558,upstream,Yellow,8.76,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_upsample.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+559,upstream,Yellow,8.81,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/fsr3upscaler/ffx_fsr3upscaler_sample.h,Code Duplication; Excess Number of Function Arguments
+560,upstream,Yellow,8.81,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_sample.h,Code Duplication; Excess Number of Function Arguments
+561,upstream,Yellow,8.81,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr3upscaler/ffx_fsr3upscaler_sample.h,Code Duplication; Excess Number of Function Arguments
+562,upstream,Yellow,8.81,0,gpu/third_party/imgui/imgui.h,Lines of Declarations in a Single File; Complex Conditional; Excess Number of Function Arguments; Primitive Obsession
+563,upstream,Yellow,8.82,0,gpu/third_party/sirit/externals/SPIRV-Headers/tools/buildHeaders/header.cpp,Bumpy Road Ahead; Complex Method
+564,upstream,Yellow,8.88,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_profile_dialog/np_profile_dialog_ui.cpp,Complex Method; Code Duplication
+565,upstream,Yellow,8.88,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/opticalflow/ffx_opticalflow_compute_scd_divergence.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+566,upstream,Yellow,8.88,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/opticalflow/ffx_opticalflow_compute_scd_divergence.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+567,upstream,Yellow,8.89,0,gpu/third_party/sirit/externals/SPIRV-Headers/tools/buildHeaders/main.cpp,"Deep, Nested Complexity; Complex Method"
+568,upstream,Yellow,8.9,0,third_party/LibAtrac9/C/src/bit_allocation.c,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+569,upstream,Yellow,8.95,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_game_motion_vector_field.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+570,upstream,Yellow,8.95,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_game_motion_vector_field.h,"Bumpy Road Ahead; Deep, Nested Complexity; Complex Method"
+571,upstream,Yellow,8.95,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_tcr_autogen.h,Bumpy Road Ahead; Complex Method; Code Duplication
+572,upstream,Green,9.09,0,gpu/bbnet/vendor/shadps4/core/net/p2p_crypto.cpp,Complex Method; Complex Conditional; Excess Number of Function Arguments
+573,upstream,Green,9.09,0,gpu/shadps4/video_core/host_shaders/fsr/ffx_a.h,Number of Functions in a Single Module
+574,upstream,Green,9.09,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_reconstruct_previous_depth.h,"Deep, Nested Complexity; Excess Number of Function Arguments"
+575,upstream,Green,9.09,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_reconstruct_previous_depth.h,"Deep, Nested Complexity; Excess Number of Function Arguments"
+576,upstream,Green,9.09,0,gpu/third_party/imgui/imgui_internal.h,Lines of Declarations in a Single File; Excess Number of Function Arguments; Primitive Obsession
+577,upstream,Green,9.12,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/backend/dx12/ffx_backends_dx12.cpp,Complex Method; Excess Number of Function Arguments
+578,upstream,Green,9.15,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_invitation.cpp,Complex Method; Excess Number of Function Arguments
+579,upstream,Green,9.21,0,gpu/third_party/sirit/externals/SPIRV-Headers/tools/buildHeaders/bin/generate_language_headers.py,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+580,upstream,Green,9.24,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/opticalflow/ffx_opticalflow_common.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+581,upstream,Green,9.24,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/opticalflow/ffx_opticalflow_compute_optical_flow_v5.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+582,upstream,Green,9.24,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/opticalflow/ffx_opticalflow_common.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+583,upstream,Green,9.24,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/opticalflow/ffx_opticalflow_compute_optical_flow_v5.h,Bumpy Road Ahead; Complex Method; Excess Number of Function Arguments
+584,upstream,Green,9.24,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_depth_clip.h,"Bumpy Road Ahead; Deep, Nested Complexity"
+585,upstream,Green,9.32,0,gpu/bbnet/vendor/shadps4/shadnet/server_probe.cpp,Complex Method
+586,upstream,Green,9.38,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_friends.cpp,Code Duplication
+587,upstream,Green,9.38,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_trophy.cpp,Complex Method; Excess Number of Function Arguments
+588,upstream,Green,9.38,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_profile_dialog/np_profile_dialog.cpp,Code Duplication
+589,upstream,Green,9.38,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_signaling/np_signaling_helpers.cpp,Complex Conditional; Excess Number of Function Arguments
+590,upstream,Green,9.38,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_disocclusion_mask.h,"Deep, Nested Complexity"
+591,upstream,Green,9.38,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_disocclusion_mask.h,"Deep, Nested Complexity"
+592,upstream,Green,9.38,0,gpu/third_party/magic_enum/include/magic_enum/magic_enum_switch.hpp,Code Duplication
+593,upstream,Green,9.38,0,gpu/third_party/magic_enum/include/magic_enum/magic_enum_utility.hpp,Code Duplication
+594,upstream,Green,9.38,0,gpu/third_party/miniz/miniz.h,Excess Number of Function Arguments; Primitive Obsession
+595,upstream,Green,9.38,0,gpu/third_party/sirit/src/instructions/atomic.cpp,Excess Number of Function Arguments
+596,upstream,Green,9.38,0,gpu/third_party/sirit/src/instructions/image.cpp,Excess Number of Function Arguments
+597,upstream,Green,9.38,0,gpu/third_party/sirit/src/instructions/type.cpp,Excess Number of Function Arguments; Primitive Obsession
+598,upstream,Green,9.39,0,gpu/bbnet/vendor/shadps4/core/libraries/net/net_p2p_ioctl.cpp,Complex Method
+599,upstream,Green,9.4,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_handler/np_handler_web_api.cpp,Bumpy Road Ahead; Complex Method
+600,upstream,Green,9.47,0,third_party/LibAtrac9/C/src/scale_factors.c,Bumpy Road Ahead; Complex Method
+601,upstream,Green,9.51,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_lock.h,Bumpy Road Ahead; Complex Method
+602,upstream,Green,9.53,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_compute_inpainting_pyramid.h,Complex Conditional
+603,upstream,Green,9.53,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_compute_inpainting_pyramid.h,Complex Conditional
+604,upstream,Green,9.6,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_commerce/np_commerce.cpp,Complex Method
+605,upstream,Green,9.68,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api2/np_web_api2_context.h,Complex Conditional
+606,upstream,Green,9.68,0,gpu/bbnet/vendor/shadps4/core/libraries/np/np_web_api2/np_web_api2_push_event.h,Complex Conditional
+607,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_inpainting.h,Complex Conditional
+608,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/opticalflow/ffx_opticalflow_generate_scd_histogram.h,Excess Number of Function Arguments
+609,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/src/shared/ffx_breadcrumbs_list.cpp,Excess Number of Function Arguments
+610,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_inpainting.h,Complex Conditional
+611,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/opticalflow/ffx_opticalflow_generate_scd_histogram.h,Excess Number of Function Arguments
+612,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_accumulate.h,Excess Number of Function Arguments
+613,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_common.h,Excess Number of Function Arguments
+614,upstream,Green,9.68,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/upscalers/fsr3/include/gpu/fsr2/ffx_fsr2_postprocess_lock_status.h,Excess Number of Function Arguments
+615,upstream,Green,9.68,0,gpu/third_party/sirit/include/sirit/sirit.h,Excess Number of Function Arguments
+616,upstream,Green,9.68,0,gpu/third_party/sirit/src/instructions/bit.cpp,Excess Number of Function Arguments
+617,upstream,Green,9.68,0,gpu/third_party/sirit/src/instructions/flow.cpp,Excess Number of Function Arguments
+618,upstream,Green,9.68,0,gpu/third_party/sirit/src/instructions/misc.cpp,Excess Number of Function Arguments
+619,upstream,Green,9.68,0,third_party/LibAtrac9/C/src/huffCodes.c,Excess Number of Function Arguments
+620,upstream,Green,9.84,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/frameinterpolation/ffx_frameinterpolation_optical_flow_vector_field.h,Bumpy Road Ahead
+621,upstream,Green,9.84,0,gpu/third_party/fsr-vulkan/upstream/ffx-1.1.4/sdk/include/FidelityFX/gpu/opticalflow/ffx_opticalflow_filter_optical_flow_v5.h,Bumpy Road Ahead
+622,upstream,Green,9.84,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/api/internal/ffx_api_helper.h,Bumpy Road Ahead
+623,upstream,Green,9.84,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/frameinterpolation/ffx_frameinterpolation_optical_flow_vector_field.h,Bumpy Road Ahead
+624,upstream,Green,9.84,0,gpu/third_party/fsr-vulkan/upstream/ffx-2.3.0/Kits/FidelityFX/framegeneration/fsr3/include/gpu/opticalflow/ffx_opticalflow_filter_optical_flow_v5.h,Bumpy Road Ahead
+625,upstream,Green,9.84,0,gpu/third_party/magic_enum/include/magic_enum/magic_enum_flags.hpp,Bumpy Road Ahead
