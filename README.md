@@ -68,6 +68,12 @@ for the World Editor. The [PT guide](docs/PATH_TRACING.md) explains settings and
 To create a Windows package, follow the packaging prerequisites in the build guide and run
 `bash packaging/windows/package.sh`.
 
+## Code Health refactoring campaign
+
+We are working toward [Code Health 10.0 across the codebase](docs/refactoring/README.md)
+through incremental, measured refactoring. Contributors working on the campaign can
+follow the [refactoring playbook](docs/refactoring/PLAYBOOK.md) and [agent guidance](AGENTS.md).
+
 ## Credits
 
 Thank you to FromSoftware and Japan Studio for the original game, and to everyone who
