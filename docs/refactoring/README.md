@@ -50,13 +50,52 @@ and evidence. CodeScene cannot certify a numerical 10.0 for those languages.
 
 ## 2. Establish the baseline and measure progress
 
-Initial repository snapshot on 2026-12-27 is commit
-`8e408650537bda3a51a8099e422b080891dcee7b`, containing 2,324 tracked files. Early CodeScene
-MCP probes are recorded in [BACKLOG.md](BACKLOG.md). The full measurement is the first campaign
-deliverable after this charter.
+The initial complete baseline was measured on 2026-12-27 at commit
+`2395d6be9cf0532474f5f47133bede238306b7ee`, containing 2,333 tracked files. The
+[baseline dashboard](BASELINE.md), [immutable snapshot](codehealth-baseline.json),
+[current snapshot](codehealth-current.json) and [ranked debt queue](codehealth-queue.csv)
+are the campaign's starting point. All 1,502 eligible source paths were analysed by
+CodeScene CLI 1.0.41 with four concurrent workers and default rules. Of those, 1,106
+received numeric scores and 396 returned an explicit no-scorable-code result. No analysis
+errors remain. The four early MCP scores in [BACKLOG.md](BACKLOG.md) match this CLI sweep.
 
-Create a reproducible, bounded-concurrency sweep (inspired by
-[3sx's sweep script](https://github.com/codescene-research/3sx/blob/8f26d682b0da1dfa4ade6320e8117a1b58cc6783/tools/codehealth_sweep.py)).
+The maintained-code baseline is 8.660 mean Code Health with 360 of 830 scored files at
+10.0 (43.4%). The 470 remaining scored files and the unscored-code inventory define the
+maintained campaign backlog. Upstream dependency debt covers another 155 scored files.
+
+The [sweep tool](../../tools/codehealth_sweep.py), inspired by
+[3sx's sweep script](https://github.com/codescene-research/3sx/blob/8f26d682b0da1dfa4ade6320e8117a1b58cc6783/tools/codehealth_sweep.py),
+analyzes committed blob contents with bounded concurrency and checkpoints every 25 results.
+The [inventory policy](../../tools/codehealth_inventory.py) records scope by path, including
+37 locally modified imported files identified from the shadNet patch and annotations and
+AMD's original/current source checksum manifests. It also includes the inherited FSR-Vulkan
+integration outside the upstream SDK, and the entire maintained shadPS4 renderer/recompiler.
+The first sweep classifies 403 generated FSR artifacts, 229 non-code paths, and 590
+upstream-source paths separately. No dependency is silently dropped from the inventory.
+
+For subsequent waves, run from the repository root on the desired committed revision.
+
+```sh
+python3 tools/codehealth_sweep.py --revision HEAD --output out/codehealth/next.json --workers 4
+```
+
+Use `--resume` with the same arguments after a timeout or interrupted sweep. The tool verifies
+the revision, analyzer, rules and scope fingerprint, retries pending/error rows, and preserves
+completed snapshots. Use a fresh output name per revision. When the sweep reports zero unresolved
+paths, promote it to `codehealth-current.json` and regenerate the current dashboard and queue.
+
+```sh
+cp out/codehealth/next.json docs/refactoring/codehealth-current.json
+python3 tools/codehealth_report.py docs/refactoring/codehealth-current.json \
+    --markdown docs/refactoring/CURRENT.md --queue docs/refactoring/codehealth-queue.csv
+```
+
+The historical baseline remains at its original revision. The three reporting tools were
+added after that revision and individually reviewed at Code Health 10.0; they will be included
+in the first subsequent committed-tree sweep. The baseline records the equivalent inventory
+fingerprints used during the first measurement. The scope rules are checked in with the tools.
+
+### Measurement protocol
 
 1. Enumerate tracked files with `git ls-files`, plus new source paths when assessing a patch.
    Classify them using the inventory above and confirm analyzer support. Keep the ruleset,
@@ -201,6 +240,10 @@ complement the behavioral tests and the periodic full repository sweep.
 
 | File | Role |
 | --- | --- |
+| [BASELINE.md](BASELINE.md) | First complete scope and Code Health dashboard |
+| [codehealth-baseline.json](codehealth-baseline.json) | Immutable baseline including provenance, individual statuses and exact scores |
+| [codehealth-current.json](codehealth-current.json) | Most recent committed-tree sweep |
+| [codehealth-queue.csv](codehealth-queue.csv) | Complete ranked debt queue, including upstream debt after maintained debt |
 | [PLAYBOOK.md](PLAYBOOK.md) | Versioned recipe catalogue and evidence-based evolution process |
 | [VERIFICATION.md](VERIFICATION.md) | Risk-specific baseline, build, game and renderer checks |
 | [BACKLOG.md](BACKLOG.md) | Initial measured tasks, task template and progress ledger |
