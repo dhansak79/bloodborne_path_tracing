@@ -163,6 +163,39 @@ the CodeScene pre-commit and branch change-set safeguards, plus automated test a
 checks, to sustain the target. When checking an uncommitted patch, score its actual working
 files rather than relying exclusively on a branch-versus-base comparison.
 
+## Pre-commit quality gates
+
+Install the [CodeScene CLI](https://codescene.io/docs/cli/command-reference.html) (`cs`),
+authenticate it and ensure Python 3 is available. Enable the versioned hooks once per clone.
+
+```sh
+git config --local core.hooksPath .githooks
+```
+
+The [pre-commit hook](../../.githooks/pre-commit) runs two checks in order.
+
+- **CodeScene** reads the actual staged Git blobs and compares existing source files to
+  their prior `HEAD` versions, including Git-detected renames. New scorable files (including
+  copies and newly scorable paths) must score exactly 10.0. An existing file must score at
+  least its baseline score. It also runs `cs delta --git-hook --staged` to catch new findings.
+  The hook blocks on regressions, unhealthy new files and analyzer failures. It reports
+  files with no scorable code and skips unsupported file types, which remain covered by the
+  verification matrix. Staged and unstaged source can differ safely for this check.
+- **CodeRabbit** uses the optional [CodeRabbit CLI](https://docs.coderabbit.ai/cli) with
+  `coderabbit review --agent --uncommitted --base-commit <HEAD> --gate major`. When installed,
+  it blocks on major/critical findings or an incomplete review. Install and authenticate
+  with `coderabbit auth login` (or the appropriate region/account). The hook requires the
+  tracked working tree to match the index for this review, since CodeRabbit includes
+  unstaged edits in its uncommitted scope. If the CLI is unavailable, the hook prints a skip
+  message. For an explicitly approved one-off exception to the optional review (such as a
+  service outage), set `SKIP_CODERABBIT=1` for the commit. The CodeScene gate still runs.
+
+Run `.githooks/pre-commit` to exercise both gates on the current staged diff. Run
+`python .githooks/code_health.py` to exercise the CodeScene gate alone. See
+[CodeRabbit CLI exit and gate options](https://docs.coderabbit.ai/cli/reference#review).
+Keep the CLI and repository rules consistent with the campaign measurements; these gates
+complement the behavioral tests and the periodic full repository sweep.
+
 ## Campaign files
 
 | File | Role |

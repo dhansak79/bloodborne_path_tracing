@@ -11,6 +11,9 @@ goal of an exact CodeScene Code Health score of 10.0 for every maintained, scora
 - Use CodeScene review and score tools on affected scorable files where available.
   Preserve existing health and aim for 10.0 in the code you touch. Review new headers,
   helpers and tests as well as the original files.
+- Enable and respect the [pre-commit hooks](docs/refactoring/README.md#pre-commit-quality-gates).
+  Existing files must retain their Code Health or improve, and new scorable files must
+  achieve 10.0. CodeRabbit reviews staged changes when its CLI is available.
 - Preserve guest ABI, Vulkan and shader contracts, numerical behavior, configuration
   semantics, save data, upstream provenance and licensing. Use the relevant test and
   build paths for the change. Report any evidence that could not be obtained.
