@@ -191,7 +191,8 @@ The [pre-commit hook](../../.githooks/pre-commit) runs two checks in order.
   service outage), set `SKIP_CODERABBIT=1` for the commit. The CodeScene gate still runs.
 
 Run `.githooks/pre-commit` to exercise both gates on the current staged diff. Run
-`python .githooks/code_health.py` to exercise the CodeScene gate alone. See
+`python3 .githooks/code_health.py` to exercise the CodeScene gate alone (use `python`
+instead if it selects Python 3). See
 [CodeRabbit CLI exit and gate options](https://docs.coderabbit.ai/cli/reference#review).
 Keep the CLI and repository rules consistent with the campaign measurements; these gates
 complement the behavioral tests and the periodic full repository sweep.
