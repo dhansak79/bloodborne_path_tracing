@@ -52,7 +52,7 @@ def queue(entries, changes):
 
 def write_queue(output, debt, changes):
     with output.open("w", encoding="utf-8", newline="") as stream:
-        writer = csv.writer(stream)
+        writer = csv.writer(stream, lineterminator="\n")
         writer.writerow(["rank", "scope", "band", "score", "changes_since_import", "path", "findings"])
         for index, entry in enumerate(debt, start=1):
             writer.writerow([index, entry["scope"], band(entry["score"]), entry["score"], changes[entry["path"]],
@@ -81,6 +81,12 @@ def priority_rows(debt, changes):
              ", ".join(entry.get("findings", []))] for entry in debt[:25]]
 
 
+def snapshot_time(snapshot):
+    if "finished_at" in snapshot:
+        return f"Completed `{snapshot['finished_at']}`."
+    return f"In progress since `{snapshot['started_at']}`."
+
+
 def dashboard(snapshot, debt, changes):
     entries = snapshot["files"]
     scopes = defaultdict(list)
@@ -96,7 +102,7 @@ def dashboard(snapshot, debt, changes):
     identity = snapshot["identity"]
     return [
         "# Code Health snapshot", "",
-        f"Source revision `{identity['revision']}`. Completed `{snapshot['finished_at']}`.", "",
+        f"Source revision `{identity['revision']}`. {snapshot_time(snapshot)}", "",
         f"Analyzer `{identity['analyzer'].splitlines()[0]}`. Rules `{identity['rules']}`.", "",
         f"Sweep complete **{snapshot['complete']}**. The full per-path status, provenance and score are in the JSON snapshot.", "",
         "## Repository scope", "",
